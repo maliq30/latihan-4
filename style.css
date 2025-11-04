@@ -1,0 +1,127 @@
+.card{
+    width: 360px;
+    margin: 0 auto;
+    margin-top: 170px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);    
+    font-family: "Inter", Helvetica, sans-serif;
+    padding: 10px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+h1{
+    text-align: center;
+    font-size: 15pt;
+    padding-top: 30px;
+}
+
+.up{
+    text-align: center;
+    font-size: 12pt;
+}
+.login-providers {
+    display: flex;
+    gap: 10px;
+    margin-left: 45px;
+    margin-right: 45px;
+    margin: 20px 30px;
+}
+
+.provider-btn {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #d6d6d6;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.provider-btn img {
+    width: 18px;
+}
+
+.provider-btn:hover {
+    background: #f5f8ff;
+}
+.or{
+    display: flex;
+    gap: 12px;
+    margin-right: 30px;
+    margin-left: 30px;
+    height: 1px;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+.or hr{
+    flex-grow: 1;
+}
+input{
+    padding: 10px;
+    border: 1px solid #cecece;
+    border-radius: 5px;
+}
+.email{
+    display: flex;
+    flex-direction: column;
+    padding-top: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 10pt;
+}
+.password{
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 10pt;
+}
+.text-email{
+    padding-bottom: 5px;
+}
+.text-password{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 5px;
+}
+.forgot{
+    text-decoration: none;
+    color: #006bfb;
+}
+.remember{
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 15px;
+    padding-left: 30px;
+    font-size: 10pt;
+    font-weight: bold;
+    align-items: center;
+}
+.remember input:checked{
+    background-color: #006bfb;
+}
+.button{
+    cursor: pointer;
+    padding: 7px;
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+    background-color: #006bfb;
+    color: white;
+    margin-bottom: 30px;
+    width: 84%;
+    margin-left: 30px;
+    margin-right: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.button:hover{
+    background-color: #1879ff;
+}
